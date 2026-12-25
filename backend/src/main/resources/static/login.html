@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to X</title>
+  <link rel="icon" href="img/logo.svg">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="login-wrap">
+ <div class="big-mark">
+    <img src="/images/X.jpeg" alt="X">
+</div>
+  <div class="login-card">
+    <h1 class="login-h1">Join the conversation</h1>
+    <h2 id="mode-title" class="login-h2">Sign in to X</h2>
+    <input id="displayName" placeholder="Name" maxlength="50" autocomplete="name" hidden>
+    <input id="email" placeholder="Gmail address or username" autocomplete="username">
+    <input id="password" type="password" placeholder="Password" autocomplete="current-password">
+    <ul id="rules" class="rules" hidden>
+      <li id="r-mail">Gmail address (name@gmail.com)</li>
+      <li id="r-len">At least 8 characters</li>
+      <li id="r-letter">At least one letter</li>
+      <li id="r-num">At least one number</li>
+    </ul>
+    <button id="submit-btn" class="post-btn full">Log in</button>
+    <p id="msg" class="msg"></p>
+    <p class="switch"><span id="switch-text">Don't have an account?</span> <a href="#" id="switch-link" class="tag">Sign up</a></p>
+  </div>
+</div>
+<script>
+  const $ = (id) => document.getElementById(id);
+  const GMAIL = /^[A-Za-z0-9._%+-]+@gmail\.com$/i;
+  let mode = "login";
+
+  fetch("/api/auth/me").then((r) => { if (r.ok) location.href = "/"; });
+
+  function check() {
+    const p = $("password").value;
+    return {
+      mail: GMAIL.test($("email").value.trim()),
+      len: p.length >= 8,
+      letter: /[A-Za-z]/.test(p),
+      num: /\d/.test(p),
+    };
+  }
+
+  function updateRules() {
+    const c = check();
+    $("r-mail").classList.toggle("ok", c.mail);
+    $("r-len").classList.toggle("ok", c.len);
+    $("r-letter").classList.toggle("ok", c.letter);
+    $("r-num").classList.toggle("ok", c.num);
+  }
+
+  function setMode(m) {
+    mode = m;
+    const reg = m === "register";
+    $("displayName").hidden = !reg;
+    $("rules").hidden = !reg;
+    $("email").placeholder = reg ? "Gmail address (name@gmail.com)" : "Gmail address or username";
+    $("password").placeholder = reg ? "Password (8+ characters, letters and numbers)" : "Password";
+    $("password").autocomplete = reg ? "new-password" : "current-password";
+    $("mode-title").textContent = reg ? "Create your X account" : "Sign in to X";
+    $("submit-btn").textContent = reg ? "Create account" : "Log in";
+    $("switch-text").textContent = reg ? "Already have an account?" : "Don't have an account?";
+    $("switch-link").textContent = reg ? "Log in" : "Sign up";
+    $("msg").textContent = "";
+    updateRules();
+  }
+
+  async function post(path, body) {
+    const res = await fetch(path, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+    const text = await res.text();
+    let data = text;
+    try { data = JSON.parse(text); } catch (e) {}
+    return { ok: res.ok, data };
+  }
+
+  function say(r, fallback) {
+    $("msg").textContent = typeof r.data === "string" && r.data ? r.data : fallback;
+  }
+
+  async function submit() {
+    $("msg").textContent = "";
+    const email = $("email").value.trim();
+    const password = $("password").value;
+
+    if (mode === "register") {
+      const name = $("displayName").value.trim();
+      const c = check();
+      if (!name) { $("msg").textContent = "Please enter your name"; return; }
+      if (!c.mail) { $("msg").textContent = "Use a Gmail address that ends with @gmail.com"; return; }
+      if (!c.len || !c.letter || !c.num) {
+        $("msg").textContent = "Password needs 8+ characters with letters and numbers";
+        return;
+      }
+      const r = await post("/api/auth/register", { email, password, displayName: name });
+      if (!r.ok) { say(r, "Could not sign up"); return; }
+    }
+
+    const l = await post("/api/auth/login", { login: email, password });
+    if (l.ok) location.href = "/"; else say(l, "Could not log in");
+  }
+
+  $("switch-link").onclick = (e) => { e.preventDefault(); setMode(mode === "login" ? "register" : "login"); };
+  $("submit-btn").onclick = submit;
+  $("email").oninput = updateRules;
+  $("password").oninput = updateRules;
+  ["email", "password", "displayName"].forEach((id) => {
+    $(id).onkeydown = (e) => { if (e.key === "Enter") submit(); };
+  });
+</script>
+</body>
+</html>

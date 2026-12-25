@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X</title>
+  <link rel="icon" href="img/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+
+  <aside class="left">
+   <a class="logo" href="#/home" title="X">
+    <img src="/images/X.jpeg" alt="X Logo">
+</a>
+    </a>
+    <nav>
+      <a href="#/home" class="nav-item" data-page="home"><span class="ico" data-i="home"></span><span>Home</span></a>
+      <a href="#/explore" class="nav-item" data-page="explore"><span class="ico" data-i="search"></span><span>Explore</span></a>
+      <a href="#/notifications" class="nav-item" data-page="notifications">
+        <span class="ico" data-i="bell"></span><span id="notif-badge" class="badge" hidden></span><span>Notifications</span>
+      </a>
+      <a href="#/messages" class="nav-item" data-page="messages">
+        <span class="ico" data-i="mail"></span><span id="msg-badge" class="badge" hidden></span><span>Messages</span>
+      </a>
+      <a href="#/bookmarks" class="nav-item" data-page="bookmarks"><span class="ico" data-i="bookmark"></span><span>Bookmarks</span></a>
+      <a href="#/home" id="nav-profile" class="nav-item" data-page="profile"><span class="ico" data-i="user"></span><span>Profile</span></a>
+    </nav>
+    <button id="side-post" class="post-btn big">Post</button>
+
+    <div class="user-pill">
+      <div id="pill-avatar"></div>
+      <div class="pill-text"><strong id="pill-name"></strong><span id="pill-handle"></span></div>
+      <button id="logout-btn" class="icon-btn">Log out</button>
+    </div>
+  </aside>
+
+  <main class="center">
+    <div class="topbar">
+      <div class="title-row">
+        <button id="back-btn" class="back" data-i="back" hidden></button>
+        <h2 id="page-title">Home</h2>
+      </div>
+      <div id="tabs" class="tabs"></div>
+    </div>
+
+    <section id="search-page" hidden>
+      <div class="searchbox"><span data-i="search"></span><input id="search-input" placeholder="Search people, posts, #hashtags" autocomplete="off"></div>
+    </section>
+
+    <section id="compose" class="compose" hidden>
+      <div id="compose-avatar"></div>
+      <div class="compose-main">
+        <textarea id="content" maxlength="280" placeholder="Share something with your X"></textarea>
+        <img id="img-preview" class="preview" alt="Preview" hidden>
+        <video id="vid-preview" class="preview" controls hidden></video>
+        <div class="compose-foot">
+          <div class="tools">
+            <label class="pick" title="Add photo or video">
+              <span data-i="image"></span>
+              <input id="media-input" type="file" accept="image/png,image/jpeg,image/gif,image/webp,video/mp4,video/webm,video/quicktime" hidden>
+            </label>
+            <button id="media-clear" class="icon-btn" hidden>Remove media</button>
+            <span id="counter" class="handle">0 / 280</span>
+          </div>
+          <button id="post-btn" class="post-btn">Post</button>
+        </div>
+        <p id="post-msg" class="msg"></p>
+      </div>
+    </section>
+
+    <section id="profile-head" hidden></section>
+    <section id="timeline"></section>
+  </main>
+
+  <aside class="right">
+    <div class="side-wrap">
+      <div class="searchbox side"><span data-i="search"></span><input id="side-search" placeholder="Search" autocomplete="off"></div>
+      <div id="side-results" class="dropdown" hidden></div>
+    </div>
+    <section class="card side-card promo">
+      <h3>Bring your friends</h3>
+      <p>X is better with classmates. Share the link and start a conversation.</p>
+      <button id="copy-link" class="follow-btn">Copy link</button>
+    </section>
+    <section class="card side-card"><h3>Trending now</h3><div id="trending"></div></section>
+    <section class="card side-card"><h3>People to follow</h3><div id="suggestions"></div></section>
+    <div class="foot"><span>About</span><span>Help</span><span>Terms</span><span>Privacy</span><span>© 2026 X, a student project</span></div>
+  </aside>
+
+</div>
+
+<dialog id="edit-dialog" class="dialog">
+  <h3>Edit profile</h3>
+
+  <div id="edit-cover" class="cover-prev"></div>
+  <div class="img-row">
+    <label class="follow-btn following small">Change cover
+      <input id="cover-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+    </label>
+    <button id="cover-remove" type="button" class="icon-btn">Remove cover</button>
+  </div>
+
+  <div class="img-row">
+    <div id="edit-avatar"></div>
+    <label class="follow-btn following small">Change photo
+      <input id="avatar-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+    </label>
+    <button id="avatar-remove" type="button" class="icon-btn">Remove photo</button>
+  </div>
+
+  <input id="edit-name" maxlength="50" placeholder="Name">
+  <textarea id="edit-bio" maxlength="160" placeholder="Bio"></textarea>
+  <div class="row end">
+    <button id="edit-cancel" class="follow-btn following">Cancel</button>
+    <button id="edit-save" class="post-btn">Save</button>
+  </div>
+  <p id="edit-msg" class="msg"></p>
+</dialog>
+
+<script src="js/app.js"></script>
+</body>
+</html>

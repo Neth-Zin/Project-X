@@ -1,0 +1,489 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 25051 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------------------------< com:x >--------------------------------
+[INFO] Building X 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ x >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ x ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 7 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ x ---
+[INFO] Recompiling the module because of added or removed source files.
+[INFO] Compiling 29 source files with javac [debug parameters release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ x ---
+[INFO] skip non existing resourceDirectory /Users/mac/Documents/X/backend/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ x ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ x <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ x ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-25T04:18:27.098+07:00  INFO 5995 --- [X] [           main] com.x.XApplication                       : Starting XApplication using Java 21.0.13.1 with PID 5995 (/Users/mac/Documents/X/backend/target/classes started by mac in /Users/mac/Documents/X/backend)
+2026-12-25T04:18:27.099+07:00  INFO 5995 --- [X] [           main] com.x.XApplication                       : No active profile set, falling back to 1 default profile: "default"
+2026-12-25T04:18:27.271+07:00  INFO 5995 --- [X] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-25T04:18:27.288+07:00  INFO 5995 --- [X] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 15 ms. Found 10 JPA repository interfaces.
+2026-12-25T04:18:27.446+07:00  INFO 5995 --- [X] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-25T04:18:27.451+07:00  INFO 5995 --- [X] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-25T04:18:27.451+07:00  INFO 5995 --- [X] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+2026-12-25T04:18:27.464+07:00  INFO 5995 --- [X] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 350 ms
+2026-12-25T04:18:27.554+07:00  INFO 5995 --- [X] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-25T04:18:27.569+07:00  INFO 5995 --- [X] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.18.Final
+2026-12-25T04:18:27.671+07:00  INFO 5995 --- [X] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-25T04:18:27.680+07:00  INFO 5995 --- [X] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-25T04:18:32.856+07:00  INFO 5995 --- [X] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@2a99fa07
+2026-12-25T04:18:32.856+07:00  INFO 5995 --- [X] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-25T04:18:32.941+07:00  WARN 5995 --- [X] [           main] org.hibernate.orm.jdbc                   : HHH100123: Low default JDBC fetch size: 10 (consider setting 'hibernate.jdbc.fetch_size')
+2026-12-25T04:18:32.944+07:00  INFO 5995 --- [X] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:oracle:thin:@//localhost:1521/FREEPDB1]
+	Database driver: Oracle JDBC driver
+	Database dialect: OracleDialect
+	Database version: 23.9
+	Default catalog/schema: undefined/STUDENT
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 10
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-25T04:18:33.286+07:00  INFO 5995 --- [X] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-25T04:18:34.216+07:00  INFO 5995 --- [X] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-25T04:18:34.264+07:00  INFO 5995 --- [X] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-25T04:18:34.588+07:00  WARN 5995 --- [X] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-25T04:18:34.617+07:00  WARN 5995 --- [X] [           main] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 3959b81c-d1d9-433f-b07a-1ee3710b6355
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-25T04:18:34.619+07:00  INFO 5995 --- [X] [           main] itializeUserDetailsBeanManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-25T04:18:34.669+07:00  INFO 5995 --- [X] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-25T04:18:34.751+07:00  INFO 5995 --- [X] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-25T04:18:34.753+07:00  INFO 5995 --- [X] [           main] com.x.XApplication                       : Started XApplication in 7.774 seconds (process running for 7.882)
+2026-12-25T04:18:51.391+07:00  INFO 5995 --- [X] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-25T04:18:51.392+07:00  INFO 5995 --- [X] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-25T04:18:51.393+07:00  INFO 5995 --- [X] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+Hibernate: select u1_0.id from users u1_0 where u1_0.email=? fetch first ? rows only
+Hibernate: select u1_0.id from users u1_0 where u1_0.username=? fetch first ? rows only
+Hibernate: insert into users (avatar_ver,bio,cover_ver,created_at,display_name,email,password_hash,username,id) values (?,?,?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select pi1_0.content_type from post_images pi1_0 where pi1_0.post_id=?
+Hibernate: select count(pl1_0.id) from likes pl1_0 where pl1_0.post_id=?
+Hibernate: select pl1_0.id from likes pl1_0 where pl1_0.user_id=? and pl1_0.post_id=? fetch first ? rows only
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.parent_id=?
+Hibernate: select count(r1_0.id) from reposts r1_0 where r1_0.post_id=?
+Hibernate: select r1_0.id from reposts r1_0 where r1_0.user_id=? and r1_0.post_id=? fetch first ? rows only
+Hibernate: select b1_0.id from bookmarks b1_0 where b1_0.user_id=? and b1_0.post_id=? fetch first ? rows only
+Hibernate: select pi1_0.content_type from post_images pi1_0 where pi1_0.post_id=?
+Hibernate: select count(pl1_0.id) from likes pl1_0 where pl1_0.post_id=?
+Hibernate: select pl1_0.id from likes pl1_0 where pl1_0.user_id=? and pl1_0.post_id=? fetch first ? rows only
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.parent_id=?
+Hibernate: select count(r1_0.id) from reposts r1_0 where r1_0.post_id=?
+Hibernate: select r1_0.id from reposts r1_0 where r1_0.user_id=? and r1_0.post_id=? fetch first ? rows only
+Hibernate: select b1_0.id from bookmarks b1_0 where b1_0.user_id=? and b1_0.post_id=? fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select pi1_0.id,pi1_0.content_type,pi1_0.data,pi1_0.post_id from post_images pi1_0 where pi1_0.post_id=?
+Hibernate: select pi1_0.id,pi1_0.content_type,pi1_0.data,pi1_0.post_id from post_images pi1_0 where pi1_0.post_id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p2_0.id,p2_0.content,p2_0.created_at,p2_0.parent_id,p2_0.user_id,u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username,p1_0.user_id,u2_0.id,u2_0.avatar_ver,u2_0.bio,u2_0.cover_ver,u2_0.created_at,u2_0.display_name,u2_0.email,u2_0.password_hash,u2_0.username from posts p1_0 left join posts p2_0 on p2_0.id=p1_0.parent_id left join users u1_0 on u1_0.id=p2_0.user_id join users u2_0 on u2_0.id=p1_0.user_id where p1_0.id=?
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p2_0.id,p2_0.content,p2_0.created_at,p2_0.parent_id,p2_0.user_id,u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username,p1_0.user_id,u2_0.id,u2_0.avatar_ver,u2_0.bio,u2_0.cover_ver,u2_0.created_at,u2_0.display_name,u2_0.email,u2_0.password_hash,u2_0.username from posts p1_0 left join posts p2_0 on p2_0.id=p1_0.parent_id left join users u1_0 on u1_0.id=p2_0.user_id join users u2_0 on u2_0.id=p1_0.user_id where p1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.followee_id=?
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.follower_id=?
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null order by p1_0.created_at desc
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select ui1_0.id,ui1_0.content_type,ui1_0.data,ui1_0.kind,ui1_0.user_id from user_images ui1_0 where ui1_0.user_id=? and ui1_0.kind=?
+Hibernate: insert into user_images (content_type,kind,user_id,id,data) values (?,?,?,default,?)
+Hibernate: update users set avatar_ver=?,bio=?,cover_ver=?,created_at=?,display_name=?,email=?,password_hash=?,username=? where id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select ui1_0.id,ui1_0.content_type,ui1_0.data,ui1_0.kind,ui1_0.user_id from user_images ui1_0 where ui1_0.user_id=? and ui1_0.kind=?
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select ui1_0.id,ui1_0.content_type,ui1_0.data,ui1_0.kind,ui1_0.user_id from user_images ui1_0 where ui1_0.user_id=? and ui1_0.kind=?
+Hibernate: insert into user_images (content_type,kind,user_id,id,data) values (?,?,?,default,?)
+Hibernate: update users set avatar_ver=?,bio=?,cover_ver=?,created_at=?,display_name=?,email=?,password_hash=?,username=? where id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select ui1_0.id,ui1_0.content_type,ui1_0.data,ui1_0.kind,ui1_0.user_id from user_images ui1_0 where ui1_0.user_id=? and ui1_0.kind=?
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: update users set avatar_ver=?,bio=?,cover_ver=?,created_at=?,display_name=?,email=?,password_hash=?,username=? where id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.followee_id=?
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.follower_id=?
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null order by p1_0.created_at desc
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: insert into follows (followee_id,follower_id,id) values (?,?,default)
+Hibernate: select n1_0.id from notifications n1_0 where n1_0.recipient_id=? and n1_0.actor_id=? and n1_0.kind=? fetch first ? rows only
+Hibernate: insert into notifications (actor_id,created_at,kind,post_id,recipient_id,seen,id) values (?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.followee_id=?
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.follower_id=?
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null order by p1_0.created_at desc
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.followee_id=?
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.follower_id=?
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is not null order by p1_0.created_at desc
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.followee_id=?
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.follower_id=?
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null and p1_0.id in (select pi1_0.post_id from post_images pi1_0) order by p1_0.created_at desc
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.followee_id=?
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.follower_id=?
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null order by p1_0.created_at desc
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select m1_0.id,m1_0.content,m1_0.created_at,m1_0.recipient_id,m1_0.seen,m1_0.sender_id from messages m1_0 where m1_0.sender_id=? or m1_0.recipient_id=? order by m1_0.created_at desc
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select m1_0.id,m1_0.content,m1_0.created_at,m1_0.recipient_id,m1_0.seen,m1_0.sender_id from messages m1_0 where m1_0.sender_id=? or m1_0.recipient_id=? order by m1_0.created_at desc
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.followee_id=?
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.follower_id=?
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: update messages m1_0 set m1_0.seen=true where m1_0.recipient_id=? and m1_0.sender_id=? and m1_0.seen=false
+Hibernate: select m1_0.id,m1_0.content,m1_0.created_at,m1_0.recipient_id,m1_0.seen,m1_0.sender_id from messages m1_0 where (m1_0.sender_id=? and m1_0.recipient_id=?) or (m1_0.sender_id=? and m1_0.recipient_id=?) order by m1_0.created_at
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: update messages m1_0 set m1_0.seen=true where m1_0.recipient_id=? and m1_0.sender_id=? and m1_0.seen=false
+Hibernate: select m1_0.id,m1_0.content,m1_0.created_at,m1_0.recipient_id,m1_0.seen,m1_0.sender_id from messages m1_0 where (m1_0.sender_id=? and m1_0.recipient_id=?) or (m1_0.sender_id=? and m1_0.recipient_id=?) order by m1_0.created_at
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: update messages m1_0 set m1_0.seen=true where m1_0.recipient_id=? and m1_0.sender_id=? and m1_0.seen=false
+Hibernate: select m1_0.id,m1_0.content,m1_0.created_at,m1_0.recipient_id,m1_0.seen,m1_0.sender_id from messages m1_0 where (m1_0.sender_id=? and m1_0.recipient_id=?) or (m1_0.sender_id=? and m1_0.recipient_id=?) order by m1_0.created_at
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: update messages m1_0 set m1_0.seen=true where m1_0.recipient_id=? and m1_0.sender_id=? and m1_0.seen=false
+Hibernate: select m1_0.id,m1_0.content,m1_0.created_at,m1_0.recipient_id,m1_0.seen,m1_0.sender_id from messages m1_0 where (m1_0.sender_id=? and m1_0.recipient_id=?) or (m1_0.sender_id=? and m1_0.recipient_id=?) order by m1_0.created_at
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: update messages m1_0 set m1_0.seen=true where m1_0.recipient_id=? and m1_0.sender_id=? and m1_0.seen=false
+Hibernate: select m1_0.id,m1_0.content,m1_0.created_at,m1_0.recipient_id,m1_0.seen,m1_0.sender_id from messages m1_0 where (m1_0.sender_id=? and m1_0.recipient_id=?) or (m1_0.sender_id=? and m1_0.recipient_id=?) order by m1_0.created_at
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: update messages m1_0 set m1_0.seen=true where m1_0.recipient_id=? and m1_0.sender_id=? and m1_0.seen=false
+Hibernate: select m1_0.id,m1_0.content,m1_0.created_at,m1_0.recipient_id,m1_0.seen,m1_0.sender_id from messages m1_0 where (m1_0.sender_id=? and m1_0.recipient_id=?) or (m1_0.sender_id=? and m1_0.recipient_id=?) order by m1_0.created_at
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: insert into messages (content,created_at,recipient_id,seen,sender_id,id) values (?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: update messages m1_0 set m1_0.seen=true where m1_0.recipient_id=? and m1_0.sender_id=? and m1_0.seen=false
+Hibernate: select m1_0.id,m1_0.content,m1_0.created_at,m1_0.recipient_id,m1_0.seen,m1_0.sender_id from messages m1_0 where (m1_0.sender_id=? and m1_0.recipient_id=?) or (m1_0.sender_id=? and m1_0.recipient_id=?) order by m1_0.created_at
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select m1_0.id,m1_0.content,m1_0.created_at,m1_0.recipient_id,m1_0.seen,m1_0.sender_id from messages m1_0 where m1_0.sender_id=? or m1_0.recipient_id=? order by m1_0.created_at desc
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: update messages m1_0 set m1_0.seen=true where m1_0.recipient_id=? and m1_0.sender_id=? and m1_0.seen=false
+Hibernate: select m1_0.id,m1_0.content,m1_0.created_at,m1_0.recipient_id,m1_0.seen,m1_0.sender_id from messages m1_0 where (m1_0.sender_id=? and m1_0.recipient_id=?) or (m1_0.sender_id=? and m1_0.recipient_id=?) order by m1_0.created_at
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.followee_id=?
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.follower_id=?
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null order by p1_0.created_at desc
+Hibernate: select pi1_0.content_type from post_images pi1_0 where pi1_0.post_id=?
+Hibernate: select count(pl1_0.id) from likes pl1_0 where pl1_0.post_id=?
+Hibernate: select pl1_0.id from likes pl1_0 where pl1_0.user_id=? and pl1_0.post_id=? fetch first ? rows only
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.parent_id=?
+Hibernate: select count(r1_0.id) from reposts r1_0 where r1_0.post_id=?
+Hibernate: select r1_0.id from reposts r1_0 where r1_0.user_id=? and r1_0.post_id=? fetch first ? rows only
+Hibernate: select b1_0.id from bookmarks b1_0 where b1_0.user_id=? and b1_0.post_id=? fetch first ? rows only
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select pi1_0.id,pi1_0.content_type,pi1_0.data,pi1_0.post_id from post_images pi1_0 where pi1_0.post_id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p2_0.id,p2_0.content,p2_0.created_at,p2_0.parent_id,p2_0.user_id,u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username,p1_0.user_id,u2_0.id,u2_0.avatar_ver,u2_0.bio,u2_0.cover_ver,u2_0.created_at,u2_0.display_name,u2_0.email,u2_0.password_hash,u2_0.username from posts p1_0 left join posts p2_0 on p2_0.id=p1_0.parent_id left join users u1_0 on u1_0.id=p2_0.user_id join users u2_0 on u2_0.id=p1_0.user_id where p1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p2_0.id,p2_0.content,p2_0.created_at,p2_0.parent_id,p2_0.user_id,u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username,p1_0.user_id,u2_0.id,u2_0.avatar_ver,u2_0.bio,u2_0.cover_ver,u2_0.created_at,u2_0.display_name,u2_0.email,u2_0.password_hash,u2_0.username from posts p1_0 left join posts p2_0 on p2_0.id=p1_0.parent_id left join users u1_0 on u1_0.id=p2_0.user_id join users u2_0 on u2_0.id=p1_0.user_id where p1_0.id=?
+Hibernate: select pi1_0.content_type from post_images pi1_0 where pi1_0.post_id=?
+Hibernate: select count(pl1_0.id) from likes pl1_0 where pl1_0.post_id=?
+Hibernate: select pl1_0.id from likes pl1_0 where pl1_0.user_id=? and pl1_0.post_id=? fetch first ? rows only
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.parent_id=?
+Hibernate: select count(r1_0.id) from reposts r1_0 where r1_0.post_id=?
+Hibernate: select r1_0.id from reposts r1_0 where r1_0.user_id=? and r1_0.post_id=? fetch first ? rows only
+Hibernate: select b1_0.id from bookmarks b1_0 where b1_0.user_id=? and b1_0.post_id=? fetch first ? rows only
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id=? order by p1_0.created_at
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p2_0.id,p2_0.content,p2_0.created_at,p2_0.parent_id,p2_0.user_id,u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username,p1_0.user_id,u2_0.id,u2_0.avatar_ver,u2_0.bio,u2_0.cover_ver,u2_0.created_at,u2_0.display_name,u2_0.email,u2_0.password_hash,u2_0.username from posts p1_0 left join posts p2_0 on p2_0.id=p1_0.parent_id left join users u1_0 on u1_0.id=p2_0.user_id join users u2_0 on u2_0.id=p1_0.user_id where p1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select pi1_0.content_type from post_images pi1_0 where pi1_0.post_id=?
+Hibernate: select count(pl1_0.id) from likes pl1_0 where pl1_0.post_id=?
+Hibernate: select pl1_0.id from likes pl1_0 where pl1_0.user_id=? and pl1_0.post_id=? fetch first ? rows only
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.parent_id=?
+Hibernate: select count(r1_0.id) from reposts r1_0 where r1_0.post_id=?
+Hibernate: select r1_0.id from reposts r1_0 where r1_0.user_id=? and r1_0.post_id=? fetch first ? rows only
+Hibernate: select b1_0.id from bookmarks b1_0 where b1_0.user_id=? and b1_0.post_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p2_0.id,p2_0.content,p2_0.created_at,p2_0.parent_id,p2_0.user_id,u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username,p1_0.user_id,u2_0.id,u2_0.avatar_ver,u2_0.bio,u2_0.cover_ver,u2_0.created_at,u2_0.display_name,u2_0.email,u2_0.password_hash,u2_0.username from posts p1_0 left join posts p2_0 on p2_0.id=p1_0.parent_id left join users u1_0 on u1_0.id=p2_0.user_id join users u2_0 on u2_0.id=p1_0.user_id where p1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: insert into posts (content,created_at,parent_id,user_id,id) values (?,?,?,?,default)
+Hibernate: select n1_0.id from notifications n1_0 where n1_0.recipient_id=? and n1_0.actor_id=? and n1_0.kind=? and n1_0.post_id=? fetch first ? rows only
+Hibernate: insert into notifications (actor_id,created_at,kind,post_id,recipient_id,seen,id) values (?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p2_0.id,p2_0.content,p2_0.created_at,p2_0.parent_id,p2_0.user_id,u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username,p1_0.user_id,u2_0.id,u2_0.avatar_ver,u2_0.bio,u2_0.cover_ver,u2_0.created_at,u2_0.display_name,u2_0.email,u2_0.password_hash,u2_0.username from posts p1_0 left join posts p2_0 on p2_0.id=p1_0.parent_id left join users u1_0 on u1_0.id=p2_0.user_id join users u2_0 on u2_0.id=p1_0.user_id where p1_0.id=?
+Hibernate: select pi1_0.content_type from post_images pi1_0 where pi1_0.post_id=?
+Hibernate: select count(pl1_0.id) from likes pl1_0 where pl1_0.post_id=?
+Hibernate: select pl1_0.id from likes pl1_0 where pl1_0.user_id=? and pl1_0.post_id=? fetch first ? rows only
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.parent_id=?
+Hibernate: select count(r1_0.id) from reposts r1_0 where r1_0.post_id=?
+Hibernate: select r1_0.id from reposts r1_0 where r1_0.user_id=? and r1_0.post_id=? fetch first ? rows only
+Hibernate: select b1_0.id from bookmarks b1_0 where b1_0.user_id=? and b1_0.post_id=? fetch first ? rows only
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id=? order by p1_0.created_at
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p2_0.id,p2_0.content,p2_0.created_at,p2_0.parent_id,p2_0.user_id,u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username,p1_0.user_id,u2_0.id,u2_0.avatar_ver,u2_0.bio,u2_0.cover_ver,u2_0.created_at,u2_0.display_name,u2_0.email,u2_0.password_hash,u2_0.username from posts p1_0 left join posts p2_0 on p2_0.id=p1_0.parent_id left join users u1_0 on u1_0.id=p2_0.user_id join users u2_0 on u2_0.id=p1_0.user_id where p1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select pi1_0.content_type from post_images pi1_0 where pi1_0.post_id=?
+Hibernate: select count(pl1_0.id) from likes pl1_0 where pl1_0.post_id=?
+Hibernate: select pl1_0.id from likes pl1_0 where pl1_0.user_id=? and pl1_0.post_id=? fetch first ? rows only
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.parent_id=?
+Hibernate: select count(r1_0.id) from reposts r1_0 where r1_0.post_id=?
+Hibernate: select r1_0.id from reposts r1_0 where r1_0.user_id=? and r1_0.post_id=? fetch first ? rows only
+Hibernate: select b1_0.id from bookmarks b1_0 where b1_0.user_id=? and b1_0.post_id=? fetch first ? rows only
+Hibernate: select pi1_0.content_type from post_images pi1_0 where pi1_0.post_id=?
+Hibernate: select count(pl1_0.id) from likes pl1_0 where pl1_0.post_id=?
+Hibernate: select pl1_0.id from likes pl1_0 where pl1_0.user_id=? and pl1_0.post_id=? fetch first ? rows only
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.parent_id=?
+Hibernate: select count(r1_0.id) from reposts r1_0 where r1_0.post_id=?
+Hibernate: select r1_0.id from reposts r1_0 where r1_0.user_id=? and r1_0.post_id=? fetch first ? rows only
+Hibernate: select b1_0.id from bookmarks b1_0 where b1_0.user_id=? and b1_0.post_id=? fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.followee_id=?
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.follower_id=?
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null order by p1_0.created_at desc
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where upper(u1_0.username) like upper(?) escape '\' or upper(u1_0.display_name) like upper(?) escape '\' fetch first ? rows only
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where upper(p1_0.content) like upper(?) escape '\' and p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.followee_id=?
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.follower_id=?
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null order by p1_0.created_at desc
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.avatar_ver is not null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.followee_id=?
+Hibernate: select count(f1_0.id) from follows f1_0 where f1_0.follower_id=?
+Hibernate: select count(p1_0.id) from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.user_id=? and p1_0.parent_id is null order by p1_0.created_at desc
+Hibernate: select p1_0.id,p1_0.content,p1_0.created_at,p1_0.parent_id,p1_0.user_id from posts p1_0 where p1_0.parent_id is null order by p1_0.created_at desc fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id<>? and u1_0.id not in (select f1_0.followee_id from follows f1_0 where f1_0.follower_id=?) order by u1_0.created_at desc fetch first ? rows only
+Hibernate: select count(n1_0.id) from notifications n1_0 where n1_0.recipient_id=? and n1_0.seen=false
+Hibernate: select count(m1_0.id) from messages m1_0 where m1_0.recipient_id=? and m1_0.seen=false
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.avatar_ver,u1_0.bio,u1_0.cover_ver,u1_0.created_at,u1_0.display_name,u1_0.email,u1_0.password_hash,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select f1_0.id from follows f1_0 where f1_0.follower_id=? and f1_0.followee_id=? fetch first ? rows only
+2026-12-25T04:28:32.219+07:00  INFO 5995 --- [X] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-25T04:28:32.223+07:00  INFO 5995 --- [X] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-25T04:28:32.227+07:00  INFO 5995 --- [X] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-25T04:28:32.228+07:00  INFO 5995 --- [X] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-25T04:28:32.242+07:00  INFO 5995 --- [X] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
